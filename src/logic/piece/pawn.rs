@@ -2,7 +2,7 @@ pub struct Pawn;
 use super::{EndOn::*, Move, MoveSet, MoveType::*, Pieces, Team, Vector};
 
 // TODO: promotion, en passant
-static WHITE_MOVES: &[Move] = &[
+static BLACK_MOVES: &[Move] = &[
     // forward
     Move {
         move_type: Relative {
@@ -24,7 +24,7 @@ static WHITE_MOVES: &[Move] = &[
         end_on: Enemy,
     },
 ];
-static BLACK_MOVES: &[Move] = &[
+static WHITE_MOVES: &[Move] = &[
     // forward
     Move {
         move_type: Relative {
